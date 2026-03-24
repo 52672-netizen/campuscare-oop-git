@@ -64,8 +64,8 @@ public class Main {
     static void viewTickets() {
         for(Ticket t : tickets) {
             System.out.println("ID: "+t.getId()+
-            " Status: "+t.getStatus()+
-            " Priority: "+t.priorityScore());
+                    " Status: "+t.getStatus()+
+                    " Priority: "+t.priorityScore());
         }
     }
 
